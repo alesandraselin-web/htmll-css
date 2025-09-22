@@ -1,0 +1,106 @@
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #6c47c6; /* ungu sesuai gambar */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    background: white;
+    width: 70%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Title */
+.container h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* Description */
+.container p {
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Form Layout */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: left;
+}
+
+/* Left column */
+.form-left {
+    width: 45%;
+}
+
+.form-left label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 14px;
+}
+
+.form-left input, 
+.form-left select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+/* Right column */
+.form-right {
+    width: 50%;
+}
+
+.form-right label {
+    display: block;
+    margin: 10px 0 5px;
+    font-size: 14px;
+}
+
+.form-right textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+/* Bottom section */
+.form-bottom {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Checkbox */
+.form-bottom label {
+    font-size: 14px;
+}
+
+/* Button */
+.form-bottom button {
+    background-color: #f88484;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.form-bottom button:hover {
+    background-color: #f76a6a;
+}
